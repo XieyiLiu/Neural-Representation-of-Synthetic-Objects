@@ -18,4 +18,4 @@ From the repository root in MATLAB, run an individual figure script, for example
 run(fullfile('Analysis', 'fig1d_naming_consistency.m'))
 ```
 
-All 56 scripts were run in MATLAB R2024b. Fifty-three generate plots and three report statistics. Some manuscript panels also contain externally rendered brain surfaces, schematics, or manually assembled layouts.
+All scripts were run in MATLAB R2024b.
